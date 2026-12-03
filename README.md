@@ -6,7 +6,7 @@
   </p>
   <p>
     <img src="https://img.shields.io/badge/Version-1.0.0-0ea5e9" alt="Version" />
-    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20macOS%20(Apple%20Silicon)-lightgrey" alt="Platform" />
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20macOS%20(Apple%20Silicon%20%2F%20Intel)-lightgrey" alt="Platform" />
     <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
   </p>
   <p>
@@ -16,8 +16,13 @@
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.0/yt-dlp-gui-macos.zip">
-        ⬇ macOS 版ダウンロード (yt-dlp-gui-macos.zip v1.0.0 / Apple Silicon)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.0/yt-dlp-gui-macos-arm64.dmg">
+        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.0.0)
+      </a>
+    </h3>
+    <h3>
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.0/yt-dlp-gui-macos-intel.dmg">
+        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.0.0)
       </a>
     </h3>
   </p>
@@ -51,10 +56,10 @@
 
 ---
 
-## 使い方（macOS / Apple Silicon M1〜）
+## 使い方（macOS：Apple Silicon / Intel Mac 両対応）
 
-1. 上の **「macOS 版ダウンロード (yt-dlp-gui-macos.zip v1.0.0)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui-macos.zip` をダウンロードし、ダブルクリックで解凍します。
-2. 展開された `yt-dlp-gui.app` を **アプリケーション** フォルダへ移動します。
+1. お使いの Mac に合わせて上から `.dmg` をダウンロードします（左上の  メニュー →「このMacについて」で Apple M1/M2/M3/M4 等なら **Apple Silicon 版**、Intel プロセッサなら **Intel 版** を選択）。
+2. ダウンロードした `.dmg` をダブルクリックで開き、中の `yt-dlp-gui.app` を横の **Applications** フォルダへドラッグ＆ドロップします（Python のインストールは不要です）。
 3. 高画質結合・MP3 抽出・切り抜き・YouTube 最新ストリーム抽出をフル活用したい場合は、[Homebrew](https://brew.sh/) で以下を導入してください（`.app` から自動認識されます）。
    ```bash
    brew install ffmpeg deno
