@@ -5,24 +5,24 @@
     <strong>シンプル・安全・高機能な <code>yt-dlp</code> デスクトップ GUI（Windows / macOS 対応）</strong>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Version-1.0.0-0ea5e9" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-1.0.1-0ea5e9" alt="Version" />
     <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20macOS%20(Apple%20Silicon%20%2F%20Intel)-lightgrey" alt="Platform" />
     <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
   </p>
   <p>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.0/yt-dlp-gui.exe">
-        ⬇ Windows 版ダウンロード (yt-dlp-gui.exe v1.0.0)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.1/yt-dlp-gui.exe">
+        ⬇ Windows 版ダウンロード (yt-dlp-gui.exe v1.0.1)
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.0/yt-dlp-gui-macos-arm64.dmg">
-        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.0.0)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.1/yt-dlp-gui-macos-arm64.dmg">
+        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.0.1)
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.0/yt-dlp-gui-macos-intel.dmg">
-        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.0.0)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.1/yt-dlp-gui-macos-intel.dmg">
+        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.0.1)
       </a>
     </h3>
   </p>
@@ -45,7 +45,7 @@
 
 ## 使い方（Windows）
 
-1. 上の **「Windows 版ダウンロード (yt-dlp-gui.exe v1.0.0)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui.exe` をダウンロードします。
+1. 上の **「Windows 版ダウンロード (yt-dlp-gui.exe v1.0.1)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui.exe` をダウンロードします。
 2. `yt-dlp-gui.exe` をダブルクリックして起動します（Python のインストールは不要です）。
 3. 高画質結合（1080p以上）や MP3 抽出・切り抜きを使う場合は、起動後にアプリ右上の **「ffmpeg: 未導入」** ボタンからワンクリックで `ffmpeg` を導入できます。
 
