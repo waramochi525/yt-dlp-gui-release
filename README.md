@@ -5,24 +5,24 @@
     <strong>シンプル・安全・高機能な <code>yt-dlp</code> デスクトップ GUI（Windows / macOS 対応）</strong>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Version-1.0.1-0ea5e9" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-1.1.0-0ea5e9" alt="Version" />
     <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20macOS%20(Apple%20Silicon%20%2F%20Intel)-lightgrey" alt="Platform" />
     <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
   </p>
   <p>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.1/yt-dlp-gui.exe">
-        ⬇ Windows 版ダウンロード (yt-dlp-gui.exe v1.0.1)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.1.0/yt-dlp-gui.exe">
+        ⬇ Windows 版ダウンロード (yt-dlp-gui.exe v1.1.0)
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.1/yt-dlp-gui-macos-arm64.dmg">
-        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.0.1)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.1.0/yt-dlp-gui-macos-arm64.dmg">
+        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.1.0)
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.0.1/yt-dlp-gui-macos-intel.dmg">
-        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.0.1)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.1.0/yt-dlp-gui-macos-intel.dmg">
+        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.1.0)
       </a>
     </h3>
   </p>
@@ -40,12 +40,13 @@
 - **ジャケット画像・字幕保存**: MP3 / M4A / MP4 へのサムネイル・メタデータ埋め込み、字幕（`.srt`）の同時保存に対応。
 - **Cookie 連携 ＆ 自動診断**: `cookies.txt` 指定時に YouTube のログイン Cookie 有無を自動チェックします。
 - **履歴検索 ＆ テーマ・フォント切替**: ダーク / ライト切替、フォント（`BIZ UDPゴシック` / `Hiragino Sans` 等）と文字サイズをリアルタイム変更可能。
+- **アプリ内自己更新**: 新バージョンの確認〜更新〜再起動、および `yt-dlp`・`ffmpeg` の導入・更新をすべてアプリ内で完結できます。
 
 ---
 
 ## 使い方（Windows）
 
-1. 上の **「Windows 版ダウンロード (yt-dlp-gui.exe v1.0.1)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui.exe` をダウンロードします。
+1. 上の **「Windows 版ダウンロード (yt-dlp-gui.exe v1.1.0)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui.exe` をダウンロードします。
 2. `yt-dlp-gui.exe` をダブルクリックして起動します（Python のインストールは不要です）。
 3. 高画質結合（1080p以上）や MP3 抽出・切り抜きを使う場合は、起動後にアプリ右上の **「ffmpeg: 未導入」** ボタンからワンクリックで `ffmpeg` を導入できます。
 
