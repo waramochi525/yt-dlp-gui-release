@@ -5,24 +5,24 @@
     <strong>シンプル・安全・高機能な <code>yt-dlp</code> デスクトップ GUI（Windows / macOS 対応）</strong>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Version-1.1.0-0ea5e9" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-1.2.0-0ea5e9" alt="Version" />
     <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20macOS%20(Apple%20Silicon%20%2F%20Intel)-lightgrey" alt="Platform" />
     <img src="https://img.shields.io/badge/License-MIT-green" alt="License" />
   </p>
   <p>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.1.0/yt-dlp-gui.exe">
-        ⬇ Windows 版ダウンロード (yt-dlp-gui.exe v1.1.0)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.2.0/yt-dlp-gui.exe">
+        ⬇ Windows 版ダウンロード (yt-dlp-gui.exe v1.2.0)
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.1.0/yt-dlp-gui-macos-arm64.dmg">
-        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.1.0)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.2.0/yt-dlp-gui-macos-arm64.dmg">
+        ⬇ macOS 版ダウンロード [Apple Silicon: M1以降] (.dmg v1.2.0)
       </a>
     </h3>
     <h3>
-      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.1.0/yt-dlp-gui-macos-intel.dmg">
-        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.1.0)
+      <a href="https://github.com/waramochi525/yt-dlp-gui-release/releases/download/v1.2.0/yt-dlp-gui-macos-intel.dmg">
+        ⬇ macOS 版ダウンロード [Intel Mac] (.dmg v1.2.0)
       </a>
     </h3>
   </p>
@@ -33,7 +33,7 @@
 ## 主な機能
 
 - **事前プレビュー**: ダウンロード前に動画のタイトル・投稿者・再生時間・サムネイル・`LIVE` 状態を確認できます。
-- **キュー ＆ クリップボード監視**: 複数の URL をまとめて連続ダウンロード。クリップボード監視で URL コピーだけで自動追加も可能。
+- **並列ダウンロード ＆ キュー**: 推奨の **2 / 3 / 4 本** を選択式（5本以上はカスタム数値入力で最大 16 本）で指定でき、複数動画の同時並列ダウンロードや行ごとの進捗・個別停止に対応。HLS 分割通信の同時フラグメント設定やクリップボード監視自動追加も可能。
 - **区間指定（切り抜き）**: 開始時間〜終了時間を指定して欲しいシーンだけ保存できます（※`ffmpeg` 必須）。
 - **多彩な保存形式**: 最高画質 (MP4 / オリジナル形式)、1080p、720p、480p、音声のみ (MP3 / M4A)。
 - **禁止文字の半角置換**: `/` や `:` などを全角にせず、`-` / `_` / スペース等に置換する設定を選べます。
@@ -46,7 +46,7 @@
 
 ## 使い方（Windows）
 
-1. 上の **「Windows 版ダウンロード (yt-dlp-gui.exe v1.1.0)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui.exe` をダウンロードします。
+1. 上の **「Windows 版ダウンロード (yt-dlp-gui.exe v1.2.0)」** または右側の **[Releases](../../releases)** から `yt-dlp-gui.exe` をダウンロードします。
 2. `yt-dlp-gui.exe` をダブルクリックして起動します（Python のインストールは不要です）。
 3. 高画質結合（1080p以上）や MP3 抽出・切り抜きを使う場合は、起動後にアプリ右上の **「ffmpeg: 未導入」** ボタンからワンクリックで `ffmpeg` を導入できます。
 
